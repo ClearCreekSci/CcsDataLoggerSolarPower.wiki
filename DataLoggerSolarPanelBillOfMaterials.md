@@ -1,16 +1,19 @@
-<-- [Back to weather logger project electronics](https://github.com/ClearCreekSci/CcsDataLoggerSolarPanel/tree/main/electronics)
+<-- [Back to data logger solar panel project electronics](https://github.com/ClearCreekSci/CcsDataLoggerSolarPanel/tree/main/electronics)
 
 ## Bill of Materials
 
-The following components or their equivalents are needed to create a Clear Creek Scientific Weather Logger:
+The following components or their equivalents are needed to create a mobile power solution for a Clear Creek Scientific Data Logger. The examples listed below are all compatible and guaranteed to connect together properly.
+For example, the battery comes pre-fitted with a JST-PH connector that matches the input on the bq25185 charger circuit. Also the charger is limited to provide current at a safe rate for the battery shown. Note that the components listed are currently being beta-tested and may change in the future.
+
 
 |Manufacturer|Model|Description|Quantity|Example|
 |------------|-----|-----------|--------|-------|
-|Raspberry Pi|Zero WH or Zero 2 W with Header|Single-board computer with wireless (W) and header (H)|1|https://www.adafruit.com/product/3708 or https://www.adafruit.com/product/6008|
-|Raspberry Pi|12.5 W|Micro USB Power Supply (or equivalent)|1|https://www.microcenter.com/product/643086/raspberry-pi-125-watt-power-supply|
-|Multiple|At least 32 GB|Micro-SD card|1|https://www.microcenter.com/product/675340/sandisk-32gb-ultra-sdxc-class-10-u1-flash-memory-card|
-|Adafruit|BME280|Temperature, Humidity, and Pressure sensor|1|https://www.adafruit.com/product/2652|
-|Adafruit|STEMMA QT/Qwiic JST SH 4-pin Cable 1 mm pitch with Female Sockets|Connector: use this if you don't want to do any soldering|1|https://www.adafruit.com/product/4397|
-|Multiple|Female-to-female jumper wires|Optional: use instead of the STEMMA QT/Qwiic connector|4|https://www.adafruit.com/product/1950|
+|Voltaic P126|6V 2W - ETFE |Solar Panel|1|https://www.adafruit.com/product/5366|
+|Adafruit|3.8 / 1.1mm to 2.1mm DC Jack Adapter Cable|Adapter Cable for Solar Panel|1|https://www.adafruit.com/product/2788|
+|Adafruit|2.1mm jack to screw terminal block|Female DC Power Adapter|1|https://www.adafruit.com/product/368|
+|Adafruit|bq25185|Solar Lithium Ion/Polymer Charger|1|https://www.adafruit.com/product/6091|
+|PKCell|ICR18650|Lithium Ion Cylindrical Battery 3.7v 2200mAh|1|https://www.adafruit.com/product/1781|
 
-<-- [Back to weather logger project electronics](https://github.com/ClearCreekSci/CcsDataLoggerSolarPanel/tree/main/electronics)
+
+
+<-- [Back to data logger solar panel project electronics](https://github.com/ClearCreekSci/CcsDataLoggerSolarPanel/tree/main/electronics)
