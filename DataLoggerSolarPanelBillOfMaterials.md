@@ -1,4 +1,4 @@
-<-- [Back to data logger solar panel project electronics](https://github.com/ClearCreekSci/CcsDataLoggerSolarPanel/tree/main/electronics)
+<-- [Back to data logger solar panel project electronics](https://github.com/ClearCreekSci/CcsDataLoggerSolarPower)
 
 ## Bill of Materials
 
@@ -16,4 +16,4 @@ For example, the battery comes pre-fitted with a JST-PH connector that matches t
 
 
 
-<-- [Back to data logger solar panel project electronics](https://github.com/ClearCreekSci/CcsDataLoggerSolarPanel/tree/main/electronics)
+<-- [Back to data logger solar panel project electronics](https://github.com/ClearCreekSci/CcsDataLoggerSolarPower)
