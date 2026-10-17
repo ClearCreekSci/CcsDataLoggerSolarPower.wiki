@@ -1,4 +1,4 @@
-# [Adafruit bq25185](https://www.adafruit.com/product/6091)
+[Adafruit bq25185](https://www.adafruit.com/product/6091) DC charger for solar panel and Lithium-ion/Lithium-poly batteries.
 
 
 ```
@@ -10,7 +10,7 @@
              |                                                 |
 ----->     +-+-+                                     +---------+
 Charge     | U |                                     |  screw  | -----> 
-battery    | S |                                     |terminal + GND          
+battery    | S |              Adafruit bq25185       |terminal + GND          
 with USB-C | B |                                     |  block  + 5v output to Raspberry Pi
 Cable      | C |                                     |         | ----->
 ----->     +-+-+                                     +---------+
